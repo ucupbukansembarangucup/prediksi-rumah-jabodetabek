@@ -1,0 +1,41 @@
+{
+  "terbaik": "Gradient Boosting",
+  "hasil": {
+    "Linear Regression": {
+      "CV_RMSE": 1977792576.1130168,
+      "Test_MAE": 748155960.385978,
+      "Test_RMSE": 1970583952.089879,
+      "Test_R2": 0.8130821981914595,
+      "Test_MdAPE": 18.793787123389677,
+      "params": {
+        "positive": false,
+        "fit_intercept": false
+      }
+    },
+    "Random Forest": {
+      "CV_RMSE": 1971947554.7674553,
+      "Test_MAE": 702552795.0755292,
+      "Test_RMSE": 1854815731.0930858,
+      "Test_R2": 0.8343992410685933,
+      "Test_MdAPE": 14.427815098080782,
+      "params": {
+        "n_estimators": 100,
+        "min_samples_leaf": 1,
+        "max_features": 0.6,
+        "max_depth": null
+      }
+    },
+    "Gradient Boosting": {
+      "CV_RMSE": 1925784229.5926247,
+      "Test_MAE": 702492458.1306647,
+      "Test_RMSE": 1769581950.9886787,
+      "Test_R2": 0.8492691522804086,
+      "Test_MdAPE": 17.344356392199494,
+      "params": {
+        "n_estimators": 200,
+        "max_depth": 4,
+        "learning_rate": 0.1
+      }
+    }
+  }
+}
